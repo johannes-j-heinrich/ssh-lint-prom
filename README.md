@@ -1,0 +1,1 @@
+Lints an SSH config and checksum manifest configured via environment variables, enforcing a line cap and printing Prometheus gauge metrics.
